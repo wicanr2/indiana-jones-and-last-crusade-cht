@@ -83,7 +83,7 @@ jobs:
           cp scummvm "$A/MacOS/scummvm"
           # 中文遊戲(LFL+字型+語音)由本機 package_macos_local.sh 折入 Resources/game;此處先留空。
           # FM-Towns + ZH_CHN;indy3 必須最後
-          printf '#!/bin/sh\ncd "$(dirname "$0")"\nexec ./scummvm -p ../Resources/game --platform=fmtowns --language=cn "$@" indy3\n' > "$A/MacOS/launch.sh"
+          printf '#!/bin/sh\ncd "$(dirname "$0")"\nexec ./scummvm -p ../Resources/game --platform=fmtowns --language=cn --no-aspect-ratio "$@" indy3\n' > "$A/MacOS/launch.sh"
           chmod +x "$A/MacOS/launch.sh" "$A/MacOS/scummvm"
           cat > "$A/Info.plist" <<'PLIST'
           <?xml version="1.0" encoding="UTF-8"?>
