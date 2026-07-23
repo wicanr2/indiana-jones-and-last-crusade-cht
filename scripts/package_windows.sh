@@ -19,7 +19,7 @@ cp "$GAME"/crusade_title.spr "$P/game/" 2>/dev/null || true   # 火車車廂標�
 [ -d "$GAME/voice_en" ] && cp -r "$GAME/voice_en" "$P/game/" 2>/dev/null || true
 cp "$GAME"/track*.wav "$P/game/" 2>/dev/null || true
 # FM-Towns 平台 + ZH_CHN 語言(觸發 chinese_gb16x12.fnt + _useCJKMode);indy3 必須最後
-printf '@echo off\r\nscummvm.exe -p game --platform=fmtowns --language=cn %%* indy3\r\n' > "$P/play.bat"
+printf '@echo off\r\nscummvm.exe -p game --platform=fmtowns --language=cn --no-aspect-ratio %%* indy3\r\n' > "$P/play.bat"
 # 使用說明.txt(繁中,CRLF)
 {
 cat <<'TXT'

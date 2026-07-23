@@ -33,7 +33,7 @@ cat > "$APPDIR/AppRun" <<'RUN'
 HERE="$(dirname "$(readlink -f "$0")")"
 export LD_LIBRARY_PATH="$HERE/usr/lib:${LD_LIBRARY_PATH:-}"
 # FM-Towns 平台 + ZH_CHN 語言(觸發 chinese_gb16x12.fnt + _useCJKMode);內嵌 game/
-exec "$HERE/usr/bin/scummvm" -p "$HERE/game" --platform=fmtowns --language=cn "$@" indy3
+exec "$HERE/usr/bin/scummvm" -p "$HERE/game" --platform=fmtowns --language=cn --no-aspect-ratio "$@" indy3
 RUN
 chmod +x "$APPDIR/AppRun" "$APPDIR/usr/bin/scummvm"
 
