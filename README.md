@@ -170,3 +170,13 @@ SCUMM 的腳本 bytecode 裡,每一句要角色開口的台詞,前面都寫著�
 - 1990 年代《電腦玩家》《軟體世界》《PC Game》三大誌的手冊翻譯與攻略——當年沒有中文版時,我們的聖杯日記。
 
 姊妹作:[印第安納·瓊斯:亞特蘭提斯之謎 繁中化](https://github.com/wicanr2/indiana-jones-and-the-fate-of-atlantis-cht)。
+
+## 授權
+
+程式碼、文件、逆向筆記、譯文與工具採 **RRSAL-1.0**（復古重製 source-available 授權條款，
+SPDX `LicenseRef-RRSAL-1.0`）：非商業用途免費（含修改與再散布）；實況、影片、報導與平台分潤
+明示允許，但要署名；商業用途需事先書面授權（wicanr2@gmail.com，歡迎來談）。這不是開放原始碼
+授權，對外稱 source-available。條款全文、不涵蓋的原版素材與第三方元件見 [`LICENSE`](LICENSE)。
+
+原版遊戲的執行檔、資料檔、美術與音樂屬於原權利人，本專案不散布、也無權授權它們，玩家需自備合法原版。
+本專案對 ScummVM 原始碼的補丁是 ScummVM 的衍生著作，依 GPL-2.0-or-later 提供，不在 RRSAL 範圍內。
